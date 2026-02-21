@@ -1,0 +1,314 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* navbar */
+.container{
+    width: 80%;
+    margin: 0 auto;
+   
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+}
+.nav-logo{
+    display: inline-block;
+    width: 49%;
+    vertical-align: middle;
+
+}
+.nav-logo img{
+    width: 150px;
+}
+.nav-links{
+    display: inline-block;
+    width: 49%;
+    
+   
+}
+.nav-links ul{
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+}
+.nav-links li{
+    display: inline-block;
+    padding: 10px;
+}
+/* home */
+.home{
+    height: 100vh;
+    background-image: url(drew-coffman-1872.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-cotent{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0,5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+/* who */
+  .about-section {
+    box-sizing: border-box;
+    padding: 5% 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+  }
+  
+  .about-img,
+  .about-text {
+    width: 50%;
+  }
+  
+  .about-img img {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+  }
+  
+  .about-text {
+    padding: 65px;
+  }
+  
+  .about-text h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+  .about-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .about-text ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .about-text li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+  
+  .about-text li img {
+    width: 20px;
+    margin-right: 10px;
+  }
+  
+  /* Responsive for small screens */
+  @media (max-width: 768px) {
+    .about-section {
+      flex-direction: column;
+    }
+  
+    .about-img,
+    .about-text {
+      width: 100%;
+    }
+  }
+
+  /* our */
+  .our {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5% 10%;
+    gap: 40px;
+    background-color: #f8f8f8;
+    box-sizing: border-box;
+  }
+  
+  .our-text {
+    width: 50%;
+  }
+  
+  .our-text h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .our-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  
+  .our-img {
+    width: 50%;
+  }
+  
+  .our-img img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+  }
+  
+  /* Responsive for small screens */
+  @media (max-width: 768px) {
+    .our {
+      flex-direction: column;
+      padding: 5%;
+    }
+  
+    .our-text, .our-img {
+      width: 100%;
+    }
+  }
+
+  /* baking */
+  .baking {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  .baking > div {
+    width: 30%;
+    text-align: center;
+  }
+  
+  .baking img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .baking h3 {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  .baking p {
+    font-size: 14px;
+    color: #555;
+  }
+
+  /* map */
+  .contact-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f9f9f9;
+  }
+  
+  .contact-card {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .contact-info {
+    flex: 1;
+    padding: 30px;
+  }
+  
+  .contact-info ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .contact-info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .contact-info li img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+  
+  .contact-map {
+    flex: 1;
+  }
+  
+  .contact-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    border: 0;
+  }
+
+  /* footer */
+  .footer {
+    background-color: #2f2f2f;
+    color: #ffffff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.container > div {
+    flex: 1 1 22%; 
+    margin: 10px;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.about p,
+.why span,
+.opening span,
+.contact span {
+    display: block;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* img-footer */
+.img-footer {
+    background-color: #2f2f2f; 
+    text-align: center;
+    padding: 30px 0;
+    color: #ffffff;
+}
+
+.img-footer img {
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+.img-footer p {
+    font-size: 14px;
+    color: #ccc;
+    margin: 0;
+}
